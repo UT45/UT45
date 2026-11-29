@@ -1,4 +1,4 @@
-# UT45 · AI & Quality Engineering
+# Sergey Polushin · AI & Quality Engineering
 
 **Reliable software. Intelligent systems. Real-world automation.**
 
@@ -14,4 +14,9 @@ Master's in Cloud Computing · AWS Certified AI Practitioner · AWS Certified Cl
 
 [Engineering portfolio](https://ut45.github.io/) · [Upwork](https://www.upwork.com/freelancers/~011368445c032aa9f8) · [LinkedIn](https://www.linkedin.com/in/sergey-p-97727b19b)
 
-Independent R&D projects are being prepared for public release.
+## Selected engineering projects
+
+- 🖨️ [Smart Print Workbench](https://github.com/UT45/smart-print-workbench) — AI-first fabrication, CAD and deterministic quality gates.
+- 🔧 [Assembly Workbench Demo](https://github.com/UT45/assembly-workbench-demo) — evidence-driven electronics assembly and scoped MCP tools.
+
+Curated public demonstrations with automated regression tests.

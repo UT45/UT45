@@ -12,6 +12,6 @@ US-based engineer with 8+ years of experience in enterprise software, SaaS and F
 
 Master's in Cloud Computing · AWS Certified AI Practitioner · AWS Certified Cloud Practitioner
 
-[Engineering portfolio](https://ut45.github.io/) · [Upwork](https://www.upwork.com/freelancers/~011368445c032aa9f8)
+[Engineering portfolio](https://ut45.github.io/) · [Upwork](https://www.upwork.com/freelancers/~011368445c032aa9f8) · [LinkedIn](https://www.linkedin.com/in/sergey-p-97727b19b)
 
 Independent R&D projects are being prepared for public release.
